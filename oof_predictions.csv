@@ -1,0 +1,301 @@
+id,url,label,noise_type,unsure,p_noise,pred,error,comment
+mc4ru_0000,https://xn----ctbbj1acidfjbu3a.xn--p1ai/1136-poka-my-zdes-my-dolzhny-tancevat.html,good,,1,0.5007128258850368,1,FP (good→noise),"проверено автором: связная короткая цитата, навигации мало"
+mc4ru_0001,http://roger.ru/catalog/zavodnyeigrushki/,noise,list,0,0.7802433539333444,1,,
+mc4ru_0002,http://vkupon.ru/offer/c39999-na-gps-navigator-stargps-t07-2-7-navitel-5-0-zhizn--eto-vechnoe-dvizhenie-.html,noise,fragment,1,0.8368600672149492,1,,"проверено автором: рекламная карточка купона, содержательного текста нет"
+mc4ru_0003,http://bukvy.net/books/belletristika/42854-Ostrov-ee-lyubvi.html,noise,list,0,0.684514205019263,1,,каталог книг «скачать бесплатно»
+mc4ru_0004,http://sidex.ru/view.php?id=218982&amp%3Bbreg=uregion_45&breg=ucity_148,noise,seo,0,0.7349462703682893,1,,шаблон «купить X в городе Чита»
+mc4ru_0005,http://catalog.unatlib.org.ru/cgi-bin/3/cgiirbis_64.exe?LNG=&Z21ID=&I21DBN=BUILD&P21DBN=BUILD&S21STN=1&S21REF=5&S21FMT=&C21COM=S&S21CNR=10&S21P01=0&S21P02=0&S21P03=S=&S21STR=%D0%A1%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20--%20%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5,noise,list,1,0.5826172756890302,1,,"проверено автором: библиографическая запись каталога, не связный текст"
+mc4ru_0006,https://pik21.ru/185-Palau-Toys-%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA-2-31-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82-%D0%B2-%D1%87%D0%B5%D0%BC%D0%BE%D0%B4%D0%B0%D0%BD%D0%B5.html,noise,list,0,0.4983022992204031,0,FN (noise→good),
+mc4ru_0007,http://whiteface-lodge-lake-placid.nochi.com/,good,,1,0.3706580415914074,0,,проверено автором: связное описание отеля; склейка в хвосте — меньшинство
+mc4ru_0008,http://easycross.ru/forum/post/3/zamechaniia-i-predlozheniia-po-rabote-saita,good,,0,0.4614426677775156,0,,"форум, живая речь с опечатками"
+mc4ru_0009,http://eg-tech.ru/catalog/novogodnie_nabory_svet/21638/,noise,fragment,0,0.9173359762947713,1,,
+mc4ru_0010,http://orgpage.com.ua/zaporozhe/obschestvennaya-potrebitelskaya-5240466.html,noise,list,0,0.48705750037547363,0,FN (noise→good),карточка компании в справочнике
+mc4ru_0011,http://54.fsin.su/professionalnoe-obrazovanie/pu-289.php,good,,1,0.5340536444181452,1,FP (good→noise),"проверено автором: официальная справка, текст связный"
+mc4ru_0012,https://www.banggood.com/ru/buy/eachine.html,noise,list,0,0.9450023708649125,1,,
+mc4ru_0013,http://stokavto.com.ua/price-list/pr/tochkaoporq/,noise,list,0,0.7218631383543118,1,,
+mc4ru_0014,http://uralautomarket.ru/masla/masla-dlya-cepnyh-pil/shell-vacuum-pump-s2-r-100-20l-corena-v-100-20l,noise,fragment,0,0.9587402374326421,1,,
+mc4ru_0015,http://pneumatico.ru/tyres/INTERSTATE/Winter-VAN-IWT-ST-/4609/41744.html,noise,list,0,0.9718322146940843,1,,
+mc4ru_0016,http://aslibandar.tk/top6612-kak-pravilno-obryvat-petuniyu.html,noise,seo,0,0.10789203893862978,0,FN (noise→good),проверено автором: склейка сниппетов под запрос про петунию
+mc4ru_0017,http://www.4rn.ru/catalog/multimedia/87268/183219,noise,list,1,0.9432051856181187,1,,проверено автором: карточка товара + сериализованный PHP-мусор
+mc4ru_0018,http://www.coffeemanich.ru/turka_keramicheskaya_keniya_200_ml/,noise,boilerplate,1,0.656625723902554,1,,проверено автором: обвязка магазина и дубли описания преобладают
+mc4ru_0019,https://testonjob.ru/contacts/,noise,fragment,0,0.6526304717334943,1,,
+mc4ru_0020,http://iphonehacks.com.ua/ifaux-5-upgrade-s-iphone-4-do-iphone-5-za-paru-minut/,good,,0,0.5944080200087593,1,FP (good→noise),"проверено автором: цельный юмористический пост, хвост — список популярных записей"
+mc4ru_0021,http://avtoportal44.ru/forum/thread78061-1.html,noise,seo,0,0.2797178540337263,0,FN (noise→good),проверено автором: фейковые отзывы-впаривание препарата
+mc4ru_0022,http://egov.kz/cms/ru/law/list?branches%5B0%5D=1_001&amp%3Bamp%3Btypes%5B0%5D=%D0%9F%D0%A0%D0%98%D0%9D&amp%3Bamp%3Bstatuses%5B0%5D=upd&types%5B0%5D=%D0%9F%D0%A0%D0%98%D0%9A&types%5B1%5D=%D0%A0%D0%90%D0%A1%D0%9F&types%5B2%5D=%D0%9F%D0%A0%D0%A7,noise,boilerplate,0,0.7698004452718398,1,,
+mc4ru_0023,http://surfingbird.ru/surf/ne-uvereny-chto-yuliya-skripal-hochet-vashego--6QxX7aee0,noise,fragment,0,0.5400548279405308,1,,
+mc4ru_0024,http://www.procontent.ru/release/6117.html,good,,0,0.4034646413999995,0,,
+mc4ru_0025,https://xn--80adbfgrnsegdb8agz4f2czf.xn--p1ai/cyruma/ruchej-iz-vlagalischa-foto92.html,noise,adult,0,0.09055112677664193,0,FN (noise→good),проверено автором: эротический дорвей из бессвязных фрагментов
+mc4ru_0026,https://www.aviaport.ru/digest/2010/08/24/,good,,1,0.4485482559556251,0,,"проверено автором: дайджест, анонсы новостей связные"
+mc4ru_0027,https://businessemirates.ae/news/uae-property-news/vozobnovlyaetsya-stroitelstvo-zamorozhennykh-proektov-na-o/,good,,0,0.20366025542846738,0,,
+mc4ru_0028,https://s-sila.ru/all/postnie-produkti/polufabrikaty-1/lepeshki-iz-indii,noise,broken,0,0.9549628702826398,1,,JavaScript
+mc4ru_0029,https://avtozvuk.ua/info/93754,noise,list,0,0.7511862253621536,1,,
+mc4ru_0030,https://shop.buka.ru/item/Vanquish,good,,1,0.7365008150600603,1,FP (good→noise),проверено автором: связное описание игры
+mc4ru_0031,http://mistergid.ru/children/oformlenye/9836-otkritka-dlya-papi-k-23-fevralya.html,noise,broken,0,0.8912803009871965,1,,текст в неверной раскладке
+mc4ru_0032,https://med.obozrevatel.com/symptoms/snizhenie-polovogo-vlecheniya.htm,good,,0,0.40297593274236126,0,,
+mc4ru_0033,https://esta-giardina.ru/avtomaty/00850-igrovye-avtomaty-klubnika-5000.html,noise,adult,0,0.5834332702702656,1,,"казино + кредиты, генерированный текст"
+mc4ru_0034,http://220-w.ru/215-elektrika-v-kvartire.html,good,,1,0.3156419234811479,0,,"проверено автором: SEO-текст, но связный и читаемый"
+mc4ru_0035,http://www.softforfree.com/utilities/data_recovery.html,noise,boilerplate,0,0.5983572788464224,1,,
+mc4ru_0036,http://news.ykt.ru/article/80516,good,,1,0.30445415003210724,0,,проверено автором: новость + живые комментарии
+mc4ru_0037,http://komsomolsknaamure.monavista.ru/news/2342424/,good,,0,0.23347431322299372,0,,
+mc4ru_0038,http://xn--90acibu9bh.xn--p1ai/invest.php,good,,1,0.5609766282274053,1,FP (good→noise),"проверено автором: короткое, но законченное объявление"
+mc4ru_0039,https://photoprocenter.ru/catalog/Elementi_pitania/?sort=price_desc,noise,list,0,0.5950999062836699,1,,
+mc4ru_0040,http://grud03.ru/bolezni/mastopatiya/ochagovaya-molochnoy-zhelezyi.html,noise,fragment,0,0.8338463202007732,1,,
+mc4ru_0041,http://moldnews.md/rus/news/86154,good,,0,0.27758175839422317,0,,
+mc4ru_0042,http://vishiv25.ru/voprosy/20191117/ru/stylizacja-metamorfoza-zala-o-tom-kak-vazno-pervoe-vpecatlenie/,noise,mt,0,0.34865472232885186,0,FN (noise→good),проверено автором: машинный перевод («устройстве и устройстве»)
+mc4ru_0043,http://evropharm.ru/Products/diet-f-la-fitomucil-holestenorm-5g-n-30.aspx,noise,list,0,0.4463497302147112,0,FN (noise→good),проверено автором: список препаратов + карточка
+mc4ru_0044,http://procapital.ru/showthread.php?t=27353&page=97,good,,0,0.43785046391600985,0,,форум трейдеров
+mc4ru_0045,https://naked-science.ru/article/hi-tech/amerikancy-izobreli-umnyy,noise,fragment,0,0.8423837489976722,1,,
+mc4ru_0046,http://ukrhealth.info/pukrhea1452.html,noise,seo,0,0.669284450208933,1,,товар + список городов
+mc4ru_0047,http://xxx-russian.ru/home/537077-vdul-soprotivlyayuschuyusya-samku-na-skrytuyu-kameru.html,noise,adult,0,0.6263234612122474,1,,
+mc4ru_0048,http://newlava.ru/vokrug-sveta/Page-6.html,good,,1,0.19553555407634976,0,,проверено автором: связные анонсы постов с абзацами
+mc4ru_0049,http://eforetikland.com.ua/ctg-2-13.html,noise,seo,0,0.5630823854599244,1,,спам из ключевых запросов
+mc4ru_0050,http://zoompix.ru/oboi/kreativ_yarkie_derevo,noise,boilerplate,0,0.5767756635027719,1,,
+mc4ru_0051,http://travel-man.ru/psihologiya/kak-najti-druzej-v-lyubom-vozraste/,good,,1,0.6111396173895427,1,FP (good→noise),проверено автором: короткая связная статья
+mc4ru_0052,https://salatrecepty.ru/mezhdunarodnie-hakeri-pomogut-evrosoyuzu-srazhatsya-s.html,good,,0,0.5171031695328344,1,FP (good→noise),
+mc4ru_0053,https://estate-spain.com/duplex-torre-de-la-horadada,good,,1,0.403093338609034,0,,проверено автором: связное объявление о недвижимости
+mc4ru_0054,http://verh-bish.ru/2018/08/09/9-%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F-2018-%D0%B3%D0%BE%D0%B4%D0%B0-%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D1%8B-%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%B2-%D0%B3%D0%BE%D1%81%D1%83/,good,,0,0.43300497389285986,0,,
+mc4ru_0055,http://images-photo.ru/load/shablony_dlja_fotomontazha_psd/detskij_shablon_dlja_fotomontazha_metkoe_popadanie/6-1-0-16109,noise,boilerplate,0,0.7578437902456697,1,,BB-код и ссылки на файлообменники
+mc4ru_0056,https://sudexpa.ru/news/2014/02/26/v-kazakhstane-v-rezultate-vzryva-na-shakhte-pogib-rabochii/,good,,0,0.3945349027584174,0,,
+mc4ru_0057,https://baltnews.lt/vilnius_news/20190206/1018829125/UK-koroleva-Elizaveta-vihodki.html,good,,0,0.12276849639265985,0,,
+mc4ru_0058,http://www.spletnik.ru/blogs/pro_zvezd/109331_znamenitosti-na-cfda-fashion-awards-2015,noise,list,1,0.2650964056682439,0,FN (noise→good),"проверено автором: подписи к фото + комментарии, связного текста нет"
+mc4ru_0059,http://aspandau-academy.kz/closetrenings/fin-managment/67-audit.html,noise,fragment,1,0.543587023038689,1,,"проверено автором: программа курса списком, обрывок"
+mc4ru_0060,https://adindex.ru/news/archive_2005_2008/business/5189.phtml,good,,0,0.4163883722395855,0,,
+mc4ru_0061,http://www.gortehinvest.com/yaschiki-korobki-soedinitelnie-i-razvetvitelnie/korobka-zazhimov-cerii-kzrv3-iz-aliuminiya-rv-exdi-1exdiibt4-i-1exdiibt4.html,noise,list,0,0.5266514032813693,1,,
+mc4ru_0062,http://www.time.kg/todaynews/important/27318-na-meste-ubiystva-semi-iz-vosmi-chelovek-v-ogayo-nashli-plantacii-konopli.html,noise,boilerplate,1,0.18775469863416142,0,FN (noise→good),проверено автором: лента заголовков преобладает над одной новостью
+mc4ru_0063,http://nomad.org.ua/effektivnye-metody-protiv-vypadeniya-volos-chast-2/,good,,0,0.3972279637560056,0,,проверено автором: связная статья по уходу за волосами
+mc4ru_0064,http://www.fusion-tour.ru/tours/china/education/uibe/residence.php,good,,0,0.3699985070713031,0,,
+mc4ru_0065,https://portamur.ru/news/detail/russkoe-radio-ischet-gubernatora-i-mera/,good,,0,0.35569463851556765,0,,
+mc4ru_0066,http://forum.puzzler.su/viewtopic.php?f=283&t=1630,noise,boilerplate,0,0.6634766770595748,1,,
+mc4ru_0067,http://mediabitch.ru/issledovanie-kak-brendam-popast-v-sportivnye-smi/,noise,boilerplate,0,0.6692110435884469,1,,
+mc4ru_0068,https://eudml.org/doc/67648,noise,list,1,0.6978335984598477,1,,проверено автором: библиографическая карточка с BibTeX
+mc4ru_0069,https://www.tripadvisor.ru/HotelsNear-g187053-d212240-Jumbles_Country_Park-Bolton_Greater_Manchester_England.html,noise,list,0,0.7994207575929596,1,,
+mc4ru_0070,http://ciojuiponguo.tk/znakomstva/samoe-luchshee-predlozhenie-dlya-znakomstva.php,noise,seo,0,0.5921127063260343,1,,"дорвей на .tk, склеенные сниппеты"
+mc4ru_0071,http://pozdravushka.ru/photo/9_maja_den_pobedy/otkrytki_pozdravlenija_s_9_maja/17-0-683,noise,seo,0,0.809765386005375,1,,повторы «Открытки поздравления с 9 мая»
+mc4ru_0072,https://verybet.ru/prognozy/tennis/seppi-dzhonson-14-01-2019.html,good,,1,0.36172183354401743,0,,"проверено автором: связный прогноз; ставки — тема, но не шум"
+mc4ru_0073,http://www.wacker-etm.ru/uplotnenie-grunta-asfalta/vibroplity/5.html,good,,1,0.4166436380965314,0,,проверено автором: связное описание товара + характеристики
+mc4ru_0074,https://eliberator.ru/kokain-pervie-vpechatleniya.php,noise,seo,0,0.05247127536374938,0,FN (noise→good),проверено автором: марковский генератор под наркозапросы
+mc4ru_0075,https://natulife.ru/pitanie/nutrienty/vitaminy/d/allergiya-na-kaltsiferol,noise,list,0,0.9029690538974565,1,,
+mc4ru_0076,http://xn--j1aidcn.org/%D0%B2-%D1%82%D1%83%D1%80%D1%86%D0%B8%D0%B8-%D0%B7%D0%B0%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BB%D0%B8-%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D1%86%D0%B0-%D0%B8%D0%B7-%D1%80%D1%84-%D1%85%D0%BE%D1%82%D0%B5%D0%BB/,good,,0,0.34441073913185266,0,,
+mc4ru_0077,http://www.marshrutka.lpy.by/mezhdunarodnyie-i-transfer-v-aeroportyi/byihov-moskva,noise,fragment,0,0.7677181866311386,1,,
+mc4ru_0078,http://www.meronq.com/archive/index.php/t-4293.html?s=08c96acbb664ac664ec23c39266e1f80,good,,1,0.3833844582498427,0,,проверено автором: связная форумная дискуссия
+mc4ru_0079,http://tumen.bezformata.ru/listnews/viigrali-nagradi-na-chelyabinskom/68364247/,good,,0,0.4892418489044051,0,,
+mc4ru_0080,http://edaserver.ru/cook-book/sous/st00865.html,noise,list,1,0.6000886475499816,1,,"проверено автором: только ингредиенты, самой инструкции нет"
+mc4ru_0081,http://jylyoi.kz/?query=megaline+films+kz,noise,seo,0,0.5912133916841478,1,,склейка сниппетов поисковой выдачи
+mc4ru_0082,http://turizm.kasaba.uz/ru/tours/lechebnie_tury/issyk-kul_avrora,good,,0,0.3088768413035247,0,,
+mc4ru_0083,http://vip.realtitul.ru/licenses/index.htm,noise,list,0,0.6159577096732504,1,,
+mc4ru_0084,http://310.kz/bb/index.php?s=821efc662c7263d634e6cccee0da8a37&showtopic=1989&pid=188815&st=0,good,,0,0.43371704638191527,0,,форум
+mc4ru_0085,http://decor4dom.ru/?id=423&topic=grand-casino-com,noise,adult,0,0.42020478855188764,0,FN (noise→good),проверено автором: казино-спам с вставленными ключами
+mc4ru_0086,https://rostov.n1.ru/snyat/dolgosrochno/doma/type-chastnye/district-Myasnikovan/,noise,seo,0,0.6575036613912961,1,,шаблонная SEO-страница объявлений
+mc4ru_0087,http://www.newsru.com/cinema/12aug2016/,good,,0,0.24715256601039554,0,,лента новостей с полными анонсами
+mc4ru_0088,http://internetua.com/insaider-kak-skrytaya-kiberugroza,good,,0,0.3759800127974883,0,,
+mc4ru_0089,http://torex76.ru/vitrina/product-680181/,noise,list,0,0.9446737336968812,1,,
+mc4ru_0090,https://www.spb.kp.ru/online/news/3223446/,good,,0,0.2538281599962609,0,,
+mc4ru_0091,https://vkalendare.com/pyatigorsk/5885/vyhodnye-u-sofijskogo-lednika,good,,0,0.34640896772397406,0,,
+mc4ru_0092,http://www.sostav.ru/news/2008/12/08/zar6/,good,,0,0.5216096181437361,1,FP (good→noise),
+mc4ru_0093,http://moi-krai.info/pmoikra3300.html,noise,seo,0,0.6419137081999517,1,,случайные товары + список городов
+mc4ru_0094,https://www.alphaweather.net/%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7_%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B_%D0%B2_%D0%9D%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D1%86%D0%B5,noise,list,0,0.7366833743265794,1,,таблица погоды
+mc4ru_0095,https://arsenal007.ru/catalog/instrumenty/stolyarnyiy-instrument/rubanki/kraftool-a9-1-2-premium-rubanok-metallicheskiy-160x45-mm-art-1-18550-15_z01/,noise,list,1,0.6216251698087079,1,,проверено автором: описание + список похожих товаров
+mc4ru_0096,http://sport-ul.ru/england/serder-serderov-posle-odnoy-igry-yeto,noise,boilerplate,0,0.7679534781545398,1,,
+mc4ru_0097,http://www.bookin.org.ru/?page=find&string=%C3%C8%C0-2012.%20%DD%EA%E7%E0%EC%E5%ED%20%E2%20%ED%EE%E2%EE%E9%20%F4%EE%F0%EC%E5.%20%C3%E5%EE%E3%F0%E0%F4%E8%FF.%209%20%EA%EB%E0%F1%F1&check=on,noise,list,1,0.6013754595243495,1,,проверено автором: список учебников с аннотациями
+mc4ru_0098,http://www.autoezda.com/nadegnost/559-svmat.html,good,,0,0.3094669451955685,0,,
+mc4ru_0099,http://irinapetrenko.blogspot.com/2013/04/blog-post_7558.html,noise,fragment,0,0.683145162003185,1,,
+mc4ru_0100,https://grail.su/lechenie-narkomanii/narkologicheskaya-pomoshch/,good,,0,0.33205036757590195,0,,"коммерческий, но связный текст"
+mc4ru_0101,http://ribeyebar.ru/78134181.php,noise,adult,0,0.6263716986867616,1,,
+mc4ru_0102,http://yvision.kz/post/218528,good,,0,0.1768688052322593,0,,стихи
+mc4ru_0103,http://xn----7sbdy5aaqz.xn--p1ai/novosti/index.php?page=26,good,,1,0.40457763536123187,0,,проверено автором: связный анонс спецвыпусков газет
+mc4ru_0104,https://favoritbk.com.ua/mobilnoe-prilozhenie-favorit/,noise,adult,1,0.45042518995874126,0,FN (noise→good),проверено автором: реклама казино
+mc4ru_0105,https://www.belrynok.by/2018/10/07/s-7-oktyabrya-tseny-na-toplivo-uvelichivayutsya-eshhe-na-1-kopejku/,noise,fragment,1,0.6599772753681248,1,,проверено автором: заголовок + одно предложение + теги
+mc4ru_0106,http://chess.nov.ru/?p=8165,noise,seo,0,0.4070131425457986,0,FN (noise→good),"проверено автором: склейка мусора, часть на английском"
+mc4ru_0107,https://overclockers.ru/blog/mpanasovsky/show/34945/obyavleny-ceny-huawei-p40-i-p40-pro-v-rossii,good,,0,0.42901927960435754,0,,
+mc4ru_0108,http://valbonboard.ru/c121-1764.html,noise,seo,0,0.5639124769156543,1,,
+mc4ru_0109,https://seriya-p.ru/index.php?s=59456a8b46f520eca84099fcf8c417b6,noise,boilerplate,0,0.9103061670444875,1,,
+mc4ru_0110,http://newsbz.ru/article/5067,noise,boilerplate,0,0.4772726986241994,0,FN (noise→good),
+mc4ru_0111,https://omskzdes.ru/society/37921.html,good,,0,0.48826526077681687,0,,новость + комментарии
+mc4ru_0112,http://jingstylin.webcindario.com/kysonuk/skachat-usb-drayver-gt-i9300.php,noise,seo,0,0.3105461082532289,0,FN (noise→good),проверено автором: марковский генератор
+mc4ru_0113,https://www.livemaster.ru/popular/118583-plyushevye-medvedi-na-zakaz,noise,list,0,0.5607388810956352,1,,
+mc4ru_0114,http://kurgan.bezformata.com/listnews/kurganskih-dobrovoltcev-popolnilis/63811380/,noise,fragment,0,0.6730562224184522,1,,
+mc4ru_0115,http://elabuga.drugupodarok.ru/kupon/category/bryuki,noise,seo,1,0.43218070454967883,0,FN (noise→good),проверено автором: шаблонная страница под гео-запрос
+mc4ru_0116,http://billamgroup.com/popular/documentary/350.html,noise,list,0,0.5534295598616014,1,,проверено автором: список торрентов с дублирующимися полями
+mc4ru_0117,http://zdorovoeinfo.ru/poleznye-svojstva-gorchichnikov-na-organizm/,noise,fragment,0,0.6035248981671235,1,,
+mc4ru_0118,https://news.mail.ru/economics/23657299/,noise,boilerplate,0,0.41000269294764513,0,FN (noise→good),проверено автором: новость перемежается блоками ссылок-фоторепортажей
+mc4ru_0119,http://molodejnij-chat.s-s.su/index.php?host=2711.9ps.ru,noise,seo,0,0.48899891968081727,0,FN (noise→good),склейка сниппетов поиска
+mc4ru_0120,http://mixfight.ru/multimedia/video/category/fights/,noise,list,0,0.5624060487761098,1,,
+mc4ru_0121,http://triple-chance.playrussian.net/,noise,mt,0,0.35352901747811344,0,FN (noise→good),проверено автором: машинный перевод («ртути слотов»)
+mc4ru_0122,http://kazan.bezformata.ru/word/yardem/372642/,noise,boilerplate,1,0.4325502616114606,0,FN (noise→good),проверено автором: агрегаторный шаблон + короткие сниппеты
+mc4ru_0123,http://besage.ru/category/dokumentalnoe-kino/raznoe/page/10,noise,list,1,0.4338906165761001,0,FN (noise→good),проверено автором: список видео с анонсами
+mc4ru_0124,http://www.maam.ru/detskijsad/proek-my-buduschie-olimpiicy.html,good,,1,0.19464649656520605,0,,"проверено автором: структурированный проект, текст связный"
+mc4ru_0125,http://old.isport.ua/boxing/346744-briggs-zajavilsja-na-otkrytuju-trenirovku-k-martinu-i-dzhoshua-video.html,good,,0,0.45898567165805665,0,,новость + комментарии
+mc4ru_0126,http://newsby.org/novosti/tag/mezhdunarodnyj-valyutnyj-fond-mvf,good,,1,0.4850143310800385,0,,проверено автором: связные анонсы новостей
+mc4ru_0127,https://novostienergetiki.ru/tag/trassa/,good,,1,0.39000663548920594,0,,проверено автором: страница тега с развёрнутыми связными анонсами
+mc4ru_0128,http://www.fs.com/ru/c/cwdm-xenpak-2764,noise,list,0,0.6657092980214896,1,,
+mc4ru_0129,http://forum.heroesworld.ru/showthread.php?s=e9a0c68dd20ca9a0170d1a954f7f91aa&t=12115&page=2,good,,0,0.3072413662239746,0,,форум
+mc4ru_0130,http://www.happy-giraffe.ru/user/243290/blog/post379625/,good,,0,0.30892294647654445,0,,"блог, живая речь"
+mc4ru_0131,https://fazasporta.com/catalog/begovye-dorozhki/clear-fit/begovaya-dorozhka-clear-fit-enjoy-tm-635-hrc,good,,1,0.5977886206327964,1,FP (good→noise),проверено автором: связный отзыв на товар
+mc4ru_0132,http://www.mid.ru/ru/maps/iq/-/category/10497,noise,boilerplate,0,0.4556074536294647,0,FN (noise→good),проверено автором: список заголовков пресс-релизов
+mc4ru_0133,https://aakaz.kz/kz/seminar-18-20-yanvarya-po-prostomu-o-vazhnom/,noise,list,0,0.5443988631866927,1,,расписание
+mc4ru_0134,http://www.kudel.ru/product/pugovicyi-elegant-082/,noise,fragment,0,0.624653423332289,1,,
+mc4ru_0135,http://tvoe-ya.ru/grafitovoe-zerkalo-dlya-shkafa-kupe.html,noise,seo,0,0.5794688604100992,1,,облако поисковых запросов
+mc4ru_0136,https://selfiemagazine.ru/tag/fejk/,good,,1,0.537456526290954,1,FP (good→noise),проверено автором: короткая связная заметка
+mc4ru_0137,http://saletosell.ru/8081-privoroti-lyubov-posledstviya.php,noise,seo,0,0.3111005208267545,0,FN (noise→good),проверено автором: генерация под запрос «привороты»
+mc4ru_0138,http://krasnoturinsk.sitedon.ru/raskrutka-saita,noise,seo,1,0.4618596540760664,0,FN (noise→good),проверено автором: типовая SEO-страница с подстановкой города
+mc4ru_0139,https://muzkom.com.ua/products/13181,noise,list,0,0.8904330276213869,1,,
+mc4ru_0140,https://www.livemaster.ru/item/20194547-materialy-dlya-tvorchestva-2829-kulon-agat,noise,list,0,0.9541652618168196,1,,
+mc4ru_0141,http://slavic-europe.eu/index.php/news-remarcs?start=5500,noise,fragment,0,0.6501811677794215,1,,
+mc4ru_0142,http://www.diary.ru/sms/?shorthelp&shortname=ancalina&com=0,noise,fragment,0,0.6887062358118003,1,,
+mc4ru_0143,http://uli-guli.com.ua/child-s-play/toy-shop/p71v257/,noise,list,0,0.7763356715583706,1,,
+mc4ru_0144,https://polit74.ru/economics/detail.php?ID=32314,good,,0,0.46310859120937764,0,,
+mc4ru_0145,https://delokasa.top/moskovskaya-oblast-sergiev-posad-kupit-zakladku-kokain-shishki-boshki-gashish-amfetamin-geroin-mdma-ekstazi-skorost-mefedron.html,noise,seo,0,0.27272361707116244,0,FN (noise→good),проверено автором: спам наркомагазина + обрывки Википедии
+mc4ru_0146,https://www.aqa.ru/forum/mg-ili-projektor-sd-276050-page2,good,,0,0.2939477793687734,0,,форум
+mc4ru_0147,http://oleg-pogudin.elegos.ru/forum/31-2691-2,good,,0,0.4098937216966912,0,,"форум, поздравления"
+mc4ru_0148,http://tks.kz/forumy-i-kongressy/,good,,0,0.44733461667624413,0,,
+mc4ru_0149,https://inteh.all.biz/mufta-soedinitelnaya-polietilenovaya-pe-s-vnutr-g4126623,noise,list,0,0.712309840339035,1,,
+mc4ru_0150,http://classicalforum.ru/index.php?topic=12891.0,good,,0,0.3965427066347528,0,,
+mc4ru_0151,https://infwar.ru/raznoe/roskosmos-otzyvy.html,noise,seo,1,0.15494269563671703,0,FN (noise→good),проверено автором: дорвей под запрос «Роскосмос отзывы»
+mc4ru_0152,https://lady.mail.ru/forum/topic/problemy_s_kozhej_1524569503/,good,,0,0.382657571470693,0,,форум
+mc4ru_0153,https://citycard.travel/kiev-ru/news/poster/afisha_goroda/jazz-love-songs-2015/,good,,0,0.33100783596499106,0,,
+mc4ru_0154,http://strahovoyyurist.ru/1/245-irrigatori-dlya-polosti.php,noise,seo,0,0.37568661538131337,0,FN (noise→good),проверено автором: дорвей под запрос «отзывы»
+mc4ru_0155,https://www.gazeta.ru/politics/news/2013/07/08/n_3025317.shtml,noise,fragment,0,0.6673918840911632,1,,
+mc4ru_0156,http://pohudenieoseg.abc-delo.ru/video/video-urok-aerobiki-dlya-pohudeniya-skachat.html,noise,seo,0,0.45151225598482136,0,FN (noise→good),проверено автором: синонимайзер
+mc4ru_0157,http://www.alrosa-hotels.ru/otel-s-pabom/,noise,mt,0,0.06358388477565222,0,FN (noise→good),проверено автором: машинный перевод («крекинг в саду»)
+mc4ru_0158,https://www.riadagestan.ru/news/president/ramazan_abdulatipov_pozdravil_dagestantsev_s_mezhdunarodnym_dnem_semi/,noise,fragment,0,0.6301138684233526,1,,
+mc4ru_0159,http://www.aftproject.ru/,noise,boilerplate,0,0.8830715120053303,1,,дамп PHP-массива и меню
+mc4ru_0160,https://autodmir.ru/offers/volkswagen/polo/32347741/,noise,list,1,0.7656460494207601,1,,проверено автором: объявление + список цен
+mc4ru_0161,https://sumkaclass.ru/katalog/345-ryukzak_dlya_progulok_s_arabeskovim_printom_anekke.html,good,,1,0.6966732329168467,1,FP (good→noise),проверено автором: связное описание товара
+mc4ru_0162,http://www.cnshb.ru/cnshb/newpost/arttrn.asp?val=1357719,noise,list,0,0.675095788606851,1,,библиографическая запись
+mc4ru_0163,https://avito.kz/almaty/nedvizhimost/prodazha-nedvizhimosti/prodazha-domov/prodazha-domov-v-derevne/prodajetsa-khoroshij-2-et-dom-16830.html,good,,1,0.5900926426687353,1,FP (good→noise),проверено автором: живое частное объявление
+mc4ru_0164,https://sarinform.ru/news/2015/07/18/141427,good,,0,0.401993424790343,0,,
+mc4ru_0165,http://stock-uni.ru/uni-catalog-1000401-1.htm,noise,list,0,0.6551222002213152,1,,
+mc4ru_0166,https://www.hibiny.com/news/archive/36424/,good,,0,0.41023010465423254,0,,
+mc4ru_0167,https://ag.ultra-violet.pl/52gbLbA9C,noise,list,0,0.8917060664244925,1,,
+mc4ru_0168,http://ortho-rus.tk/articles/monastyri-365.html,good,,1,0.20064452654703963,0,,проверено автором: связный исторический текст + список настоятелей
+mc4ru_0169,http://www.mcrsi.ru/tag/zdorovomu/,noise,fragment,0,0.6973926967726851,1,,
+mc4ru_0170,http://tov54.ru/catalog/rashodnye/filtry/vozdushnye/mannfilter_c25004.html,noise,boilerplate,0,0.9055884071027649,1,,
+mc4ru_0171,https://knigogid.ru/books/1452908-rabtetrad-3-4kl-fgos-shkolarossii-semenov-alrudchenko-ta-informatika-ch33-k-ucheb-semenova-al-prosveschenieinstitut-novyh-tehnologiy-201,good,,1,0.5469948336290893,1,FP (good→noise),проверено автором: связное описание книги
+mc4ru_0172,http://www.rusprofile.ru/id/8124601,noise,list,0,0.6282894440349034,1,,выписка из реестра
+mc4ru_0173,http://koleso-tut.ru/truba-gost/,good,,1,0.7083486073756595,1,FP (good→noise),проверено автором: цельный нормативный текст ГОСТа
+mc4ru_0174,https://zparta.ru/catalog/party_i_stoly/po_kharakteristikam/party_dlya_doshkolnikov/parta_transformer_comf_pro_m9_belyy_seryy/,good,,1,0.48194745951188545,0,,проверено автором: связное описание товара
+mc4ru_0175,https://polit.ru/news/2004/12/09/bribery/,good,,0,0.1359153570254765,0,,
+mc4ru_0176,https://ridero.ru/books/dushevnoe_karpachcho/,good,,0,0.23296749530228544,0,,
+mc4ru_0177,https://www.arsvest.ru/rubr/13?page=102,good,,1,0.2566688527975867,0,,проверено автором: новостная лента с полными анонсами
+mc4ru_0178,https://sadik20.ru/podelki/podelka-sozvezdiya.html,noise,boilerplate,0,0.5758545057340316,1,,подписи к картинкам
+mc4ru_0179,http://djfrancisco.tk/forum1811-konyak-noy-podarochnyy-tsena.html,noise,seo,0,0.5789566601919327,1,,дорвей на .tk
+mc4ru_0180,http://pishemsite.ru/mi-6-64gb/,noise,seo,0,0.9261544262025453,1,,хэштеги-запросы
+mc4ru_0181,http://corptransparency.ru/aboutUs,good,,0,0.4317350896878707,0,,
+mc4ru_0182,http://xn--80adbedchu0a1afba1ag8a.xn--p1ai/?p=399,good,,0,0.6095637868761997,1,FP (good→noise),проверено автором: связная статья о выращивании
+mc4ru_0183,http://rogauto.ru/menajnica-agness-siciliya-22-22-7-5-sm.html,noise,seo,0,0.5744294300635071,1,,перемешанные куски описания товара
+mc4ru_0184,http://zerx.co/actors/28907/,noise,fragment,0,0.6056711022622415,1,,
+mc4ru_0185,http://ekaterinburg.metricageo.ru/novosti/130-atmosfernye-sputniki-solara,good,,0,0.1421874558161071,0,,
+mc4ru_0186,https://www.livemaster.ru/item/18557503-materialy-dlya-tvorchestva-magnitnaya-knopka-14-mm-antik,noise,list,1,0.6108371552984142,1,,"исправлено автором (good → noise/list): описание занимает несколько строк, основной объём — список из ~40 похожих товаров"
+mc4ru_0187,https://libertycity.ru/gallery/krasivie-skrinshoty/11563-tommy-vercetti-by-patrick-brown.html,noise,boilerplate,0,0.7129855943861106,1,,HTML и BB-код
+mc4ru_0188,https://asmdetal74.ru/p350659663-vesy-vek-10000.html,noise,list,0,0.8719282652882319,1,,
+mc4ru_0189,https://clearspending.ru/supplier/inn=7707049388&kpp=665843000,noise,list,0,0.5769924453073425,1,,
+mc4ru_0190,https://kazka.ru/iz-drevnix-legend-o-fanax.html,good,,0,0.32256311067109866,0,,сказка
+mc4ru_0191,https://www.autoklad.ua/kyb_amortizatori_monomax.html,noise,seo,1,0.6364971539798241,1,,исправлено автором (good → noise/seo): хвост из ключевых запросов портит страницу
+mc4ru_0192,https://samarski-kray.livejournal.com/328566.html,good,,0,0.3947284362299185,0,,ЖЖ
+mc4ru_0193,https://nebo.ru/product/812813,noise,list,0,0.9089609847036076,1,,
+mc4ru_0194,http://velikoross.org/101228-chto-delat-patriotam-na-prezidentskih-vyborah.html,good,,0,0.09080222644833494,0,,
+mc4ru_0195,http://old-2.internews.kz/index.php-itemid=4041&catid=18.htm,good,,0,0.11421689711806285,0,,
+mc4ru_0196,https://aptekalight.ru/products/spot-cleaner-kupit-v-Syzrani,noise,seo,0,0.7433085075028618,1,,шаблон «купить X в Сызрани»
+mc4ru_0197,https://audit-websites.com/free?url=microffice.net,noise,seo,0,0.7170721235545181,1,,автогенерируемая страница аудита сайта
+mc4ru_0198,http://pensionerusur.hotbb.ru/besplatno-pensionerov/polozhen-li-besplatniy-proezd-pensioneru-s-vremennoy-registratsiey.html,noise,seo,0,0.24466587389175806,0,FN (noise→good),проверено автором: синонимайзер
+mc4ru_0199,http://tips-for-life.ru/?id=428&topic=luchshee-onlayn-kazino-1-vulkan,noise,adult,0,0.9814296479127291,1,,казино Вулкан
+mc4ru_0200,https://grani-ru-org.appspot.com/Society/Law/m.177764.html,good,,0,0.5094349113092114,1,FP (good→noise),"проверено автором: цельная новость, небольшой хвост HTML"
+mc4ru_0201,https://www.rbc.ru/society/23/07/2019/5d36e5f19a794701b86ca183?from=newsfeed,good,,0,0.09350636777667781,0,,
+mc4ru_0202,https://uriahheeps.ru/kriket/kak-stavitj-na-21-ochko-v-melbet.php,noise,adult,0,0.4653348912074495,0,FN (noise→good),проверено автором: склейка сниппетов YouTube про ставки
+mc4ru_0203,https://www.promokodabra.ru/promokod/jandekc-takci,noise,seo,1,0.34237631428303633,0,FN (noise→good),проверено автором: промостраница с повторами
+mc4ru_0204,http://promanclub.ru/remont-zala-v-kvartire-svoimi-rukami.html,noise,fragment,0,0.580898149736949,1,,
+mc4ru_0205,http://donson.su/catalog/tumby,noise,boilerplate,0,0.49668626435164015,0,FN (noise→good),SQL-запрос + меню
+mc4ru_0206,http://bizshop.by/catalog-biznesa/turisticheskij-biznes/turoperator/,good,,1,0.346848211690134,0,,проверено автором: связный текст с юридическим определением
+mc4ru_0207,http://68bit.ru/2018/01/mediatek-gotovit-dva-novyh-moshhnyh-processora-helio-p40-i-helio-p70/,good,,0,0.33327059698062583,0,,
+mc4ru_0208,http://womensss.ru/chem-zakusyivayut-viski-v-raznyih-stranah/,noise,boilerplate,0,0.6650690411746021,1,,оглавление статьи
+mc4ru_0209,http://lekarstvenie-rasteniya.ru/%D0%B1%D0%B0%D1%88%D0%BC%D0%B0%D1%87%D0%BE%D0%BA-%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B8%D0%B9/,noise,fragment,0,0.8009892061555621,1,,
+mc4ru_0210,http://sdfjimmeer.tk/blog13485-reklama-po-televizoru-sayta-nedvizhimosti.html,noise,seo,0,0.470009118501531,0,FN (noise→good),дорвей на .tk
+mc4ru_0211,https://art.goldsoch.info/obnazhennaya-negrityanka-natalya-goncharova/,good,,1,0.5426749736200851,1,FP (good→noise),проверено автором: короткое связное описание картины
+mc4ru_0212,http://www.medlinks.ru/modules.php?op=modload&name=Forum&file=viewtopic&topic=91184&forum=146,good,,1,0.4484067925677173,0,,"проверено автором: форумная ветка, речь живая"
+mc4ru_0213,https://vn.ru/news-14412/,good,,0,0.31087057000874013,0,,
+mc4ru_0214,https://www.postsovet.ru/blog/asia/363009.html,good,,0,0.44983056448238806,0,,
+mc4ru_0215,http://bobrdobr.ru/people/Kruuzoo/,noise,seo,0,0.5208342902943982,1,,закладки с наборами ключевых слов
+mc4ru_0216,http://ij.vgd.name/znanie/otvety/meditacia/meditacia4.htm,good,,0,0.30383197325850864,0,,вопросы и ответы
+mc4ru_0217,http://neyderzimie.ru/video/2010364123-fifa-2013-kogda-nachinaesh-igrat-vse-chernoe/,noise,fragment,0,0.6486919075338057,1,,
+mc4ru_0218,http://www.farpost.ru/tyumen/auto/sell_spare_parts/model/toyota+gaia/,noise,list,0,0.6018479348325163,1,,
+mc4ru_0219,http://kushay.info/mozhno-li-zamorozit-tushenoe-myaso-s-podlivkoj.html,noise,list,0,0.6035599128443028,1,,склейка ингредиентов разных рецептов
+mc4ru_0220,http://magiachisel.ru/Luna/LunnyiKalendar.aspx?p=130500000000E03000,noise,list,0,0.8418299647444261,1,,
+mc4ru_0221,http://caodai.tk/blog2422-kak-skopirovat-s-dubl-gisa-kartu.html,noise,seo,0,0.3390873932858706,0,FN (noise→good),проверено автором: дорвей-склейка на .tk
+mc4ru_0222,https://careerist.ru/news/na-vyzovy-nato-shojgu-otvechaet-sozdaniem-novyx-divizij.html,good,,0,0.16203558678923902,0,,
+mc4ru_0223,https://vkry.ru/biznes-kak-jekonomicheskaja-kategorija/,noise,seo,0,0.32569852950252437,0,FN (noise→good),проверено автором: склейка сниппетов
+mc4ru_0224,http://tanciltown.com/melbet-mobilnaya-versiya-zerkalo-sajta/,noise,fragment,0,0.6178225820619381,1,,
+mc4ru_0225,https://www.tonirovka.com/uslugi/elektro,good,,1,0.4156014599382508,0,,"проверено автором: страница услуги, описание связное"
+mc4ru_0226,http://www.fatline.com.ua/mayka-zhen-new-york-police-department.html,noise,fragment,0,0.9327188055056697,1,,
+mc4ru_0227,https://www.vekpro.ru/catalog/obrabotka-trub/trubogiby/cbc-uni-89/,noise,fragment,0,0.9403842921140733,1,,
+mc4ru_0228,https://motiva-online.ru/video/2011049545-administrativnaya-reforma-stolypina/,good,,1,0.43618470040220797,0,,исправлено автором (noise/boilerplate → good): основной объём — связная статья о реформе Столыпина; список URL только в хвосте
+mc4ru_0229,http://brand-car.ru/karbonovaja-plenka-cena-za-1-metr/,noise,seo,1,0.42411033340932336,0,FN (noise→good),проверено автором: синонимайзер («придется дать»)
+mc4ru_0230,https://www.facenews.ua/articles/2019/327882/,good,,0,0.39768394609626956,0,,
+mc4ru_0231,http://aptukhta.ru/tags/%EF%EE%EA%F0%EE%E2/,noise,seo,0,0.5296337538136741,1,,"синонимайз: «высоченнее», «оплошности мейкапа», «беглые флюиды»"
+mc4ru_0232,http://www.spark-interfax.ru/adygeya-respublika-adygeya-giaginski-raion/ooo-status-standart-inn-101010887-ogrn-1120101000161-a6d0986eb1ec4310b05c16a84a77839f,noise,list,0,0.6297169562324212,1,,выписка из реестра
+mc4ru_0233,https://interfax.com.ua/news/telecom/493856.html,good,,0,0.23747747798380714,0,,
+mc4ru_0234,http://www.interparket.ru/massive/afromoziya-poroda/,good,,1,0.4182281180224477,0,,проверено автором: длинное связное описание древесины
+mc4ru_0235,http://marfa.md/dlya-potencii/dzhenerik-zhenskoy-viagry-lovegra-lovegra-100-mg,good,,1,0.41221147780951567,0,,проверено автором: связный текст интернет-аптеки
+mc4ru_0236,https://advego.com/blog/read/freestyle/40232/?op=2582106,good,,1,0.46088194849232417,0,,проверено автором: живая блоговая переписка
+mc4ru_0237,http://sovetsk39.ru/forum/index.php?topic=2105.msg65900,noise,fragment,0,0.6860991984200109,1,,
+mc4ru_0238,https://www.pochtabank.ru/press/362649,good,,0,0.1772858615774242,0,,
+mc4ru_0239,http://must-have-salon.ru/service/kriomassazh_litsa/,noise,fragment,0,0.8540456486819644,1,,
+mc4ru_0240,http://plumraber.7m.pl/posts/608-kniga-dlja-uchitelja-po-angliiskomu-jazyku-9-klass-dvoreckaja-kontrolnye-raboty.html,noise,seo,0,0.4445677495740902,0,FN (noise→good),проверено автором: склейка фраз про учебники
+mc4ru_0241,https://www.domofond.ru/prodazha-odnokomnatnyh-kvartir-sestroretsk-d597,good,,1,0.349718585857162,0,,проверено автором: живые объявления о квартирах
+mc4ru_0242,https://it-climate.com.ua/shop/product/zakladka-freonovoi-magistrali-pod-konditsioner-model-24-80,noise,fragment,0,0.7185685888943665,1,,
+mc4ru_0243,http://nashol.com/2013010969075/ege-obschestvoznanie-samostoyatelnaya-podgotovka-k-ege-lazebnikova-a-u-brandt-m-u-2011.html,good,,1,0.4456808345920411,0,,"исправлено автором (noise/list → good): связное описание пособия + примеры заданий, преобладает осмысленный текст"
+mc4ru_0244,http://ps3hits.ru/archives/17926,good,,0,0.2825716140647238,0,,
+mc4ru_0245,http://www.kaluga-poisk.ru/novosti-kaluga/obschestvo/chuzhie-oshibki-ne-uchat-vyyavleny-grubye-narusheniya-pozharnoy-bezopasnosti,good,,0,0.19416626928724512,0,,
+mc4ru_0246,https://dialognauka.ru/press-center/article/9976/,noise,boilerplate,0,0.8657735221908612,1,,дамп PHP-массива в начале
+mc4ru_0247,http://kinocenter.su/konk.html,good,,0,0.3363314979658008,0,,
+mc4ru_0248,https://www.mgpu.ru/programs/bakalavr/logopediya-zaochnaya/,good,,1,0.34339548371336104,0,,"проверено автором: описание программы, структурированный связный текст"
+mc4ru_0249,http://automania.com.ua/gazovyie-prujinyi/nissan/almera,noise,seo,1,0.6238196204833468,1,,проверено автором: SEO-текст карточки со списком моделей
+mc4ru_0250,http://telegraf.com.ua/ukraina/obshhestvo/2258524-v-natspolitsii-rasskazali-kakuyu-attestatsiyu-proshli-eks-boytsyi-berkuta.html,good,,0,0.13261216935426942,0,,"новость, строки с URL"
+mc4ru_0251,https://ostrovok.ru/hotel/poland/wroclaw/mid6298723/dw_piast/,good,,1,0.4243395292139303,0,,проверено автором: связные отзывы об отеле
+mc4ru_0252,https://www.vkostume.ru/catalog/kostyumy_dlya_muzhchin/Kostyumy/Policejskie_i_kopy/Ivan_Kupala/,noise,boilerplate,0,0.6753352111221503,1,,меню магазина
+mc4ru_0253,http://aurora.network/forum/topic/56490-ssha-gotovjat-popytku-gosperevorota-v-rossii,good,,1,0.3949675379548968,0,,проверено автором: связная статья в форумной перепечатке
+mc4ru_0254,http://kupitedom.com/?p=44010,noise,boilerplate,1,0.4512513966203601,0,FN (noise→good),проверено автором: короткий анонс + ссылки на соседние посты
+mc4ru_0255,http://ofk-ritm.ru/,noise,seo,0,0.4496868380829307,0,FN (noise→good),проверено автором: склейка вопросов с форумов и запросов
+mc4ru_0256,http://mebelsad.tkat.ru/?mod=offers&category=mebelsad&product=OUTWELL+ANGELA+62+49+85,noise,list,0,0.9322002090086855,1,,
+mc4ru_0257,http://pokatim.ru/avtonovosti/dorozhnyye-proisshestviya/9634,good,,0,0.2683239115429788,0,,
+mc4ru_0258,https://volgasib.ru/virtual/obshestvo/v-volzhskom-nakazyvayut-voditelej-bolshegruzov/,good,,0,0.09745489183484968,0,,
+mc4ru_0259,http://kamzex.ru/%D0%B0%D0%BA%D1%81%D0%B5%D1%81%D1%81%D1%83%D0%B0%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2/,noise,seo,0,0.7420507444011994,1,,хэштеги-запросы
+mc4ru_0260,http://www.rusopt.ru/infopublic/kondicionirovanie-otoplenie/ventilyacionnye-sistemy-pryamougolnogo-secheniya.html,good,,0,0.3915677666520772,0,,
+mc4ru_0261,http://www.rubrielter.ru/board/4/35.html,noise,list,1,0.5776645012583282,1,,проверено автором: лента объявлений
+mc4ru_0262,https://newtimes.kz/proisshestviya/93314-vyyasnyayutsya-prichiny-pozhara-v-elitnom-stolichnom-zhk-britanskij-kvartal,good,,0,0.18433775707449715,0,,
+mc4ru_0263,http://ecoclimat-gree.ru/ru/szukaj-wp-iset-transport-dla-leopards-2-a5.html,noise,mt,0,0.3252821804994789,0,FN (noise→good),проверено автором: машинный перевод с польского
+mc4ru_0264,http://zritel.pro/pzritel25266.html,noise,seo,0,0.6389714280150987,1,,товары + список городов
+mc4ru_0265,http://www.ixbt.com/dvd/sony-vpl-mx25.shtml,good,,0,0.26595508842000865,0,,обзор техники
+mc4ru_0266,https://ysia.ru/v-otnoshenii-zhitelnitsy-lenskogo-rajona-vozbuzhdeno-ugolovnoe-delo-za-neuplatu-alimentov/,good,,0,0.18624967491502362,0,,
+mc4ru_0267,https://www.lawtek.ru/news/list/type/7/page/169,noise,boilerplate,0,0.36113273232294907,0,FN (noise→good),проверено автором: список заголовков с датами
+mc4ru_0268,http://dou49-apatity.ru/category/news/,good,,1,0.08003415945315354,0,,проверено автором: связные новости детсада
+mc4ru_0269,https://memberqq.live/tramadol/buy-menthamphetamine-online-lviv,noise,broken,0,0.7779895098548962,1,,в основном английский спам
+mc4ru_0270,http://chernigov.stroika.biz.ua/products/item/23-811648/,noise,fragment,0,0.9114973280683324,1,,
+mc4ru_0271,https://n-chelny.rendez-vous.ru/catalog/female/krossovki/rendez_vous_by_massimo_santini_61350001_bezhevyy-1560623/,noise,fragment,0,0.6867941700718186,1,,
+mc4ru_0272,http://monetamarket.ru/kongo-maska-rybackij-poselok-50-frankov-2007-g-unc/,noise,list,0,0.8310146264803677,1,,
+mc4ru_0273,https://kursk.dostavkin.su/catalog/tovari_dlya_doma/osveshenie/osveshchshchenie_dlya_pomeshchshcheniy,noise,list,0,0.7247988672379042,1,,
+mc4ru_0274,https://kurbik.livejournal.com/2008/06/02/,good,,1,0.5003323857552063,1,FP (good→noise),проверено автором: цельный короткий пост
+mc4ru_0275,http://real-7.ucoz.com/load/videouroki/videouroki/bukhgalterskij_uchjot_ot_nachala_uchjota_do_sostavlenija_balansa_2012_videokurs/61-1-0-597,noise,fragment,0,0.8510733867926173,1,,
+mc4ru_0276,http://kupi-kolyasku.ru/market/kolyaski_novorozhdenny/kolyaski-knizhki_letnie/bolshie_zadnie/kolyaska_progulochnaya_stokke_trailz/,good,,1,0.4736849732747219,0,,исправлено автором (noise/list → good): связное описание коляски длиннее списка вариантов цвета
+mc4ru_0277,http://www.gov.karelia.ru/Power/Ministry/Development/Pprog/stazh15japan.html,good,,0,0.3051113542524327,0,,
+mc4ru_0278,http://heritage.perm.ru/articles.php?lng=ru&pg=152,good,,0,0.4183598868564748,0,,биография
+mc4ru_0279,https://losinka.mos.ru/presscenter/news/detail/1685162.html,good,,0,0.35576754726489657,0,,
+mc4ru_0280,http://iphonerulez.ru/tags/sudebnoe-razbiratelstvo,noise,fragment,0,0.7795787045738445,1,,
+mc4ru_0281,https://teawiki.ru/chai/slabitelnyj-ot-zaporov-v-apteke-dlya-detej-i-vzroslyh/,good,,1,0.37958095196620106,0,,проверено автором: длинная связная статья
+mc4ru_0282,https://realinij-otziv.ru/ekstrakt-kakao-bobov-ptiche-moloko/,good,,1,0.22894836959836457,0,,проверено автором: связный рекламный текст
+mc4ru_0283,http://forumuraks.ru/kak-raschitat-vyplatu-bankovskogo-kredita.htmlhttp:/forumuraks.ru/kredit-600000-rubley-na-5-let.html,noise,seo,0,0.24432661578332623,0,FN (noise→good),проверено автором: склейка сниппетов про кредиты
+mc4ru_0284,https://i-nature.com.ua/kosmetika-dlya-volos/165-shampun-nastoj-dlya-volos-recepty-babushki-agafi-350ml.html/,noise,fragment,1,0.5392552154282959,1,,"исправлено автором (noise/list → noise/fragment): карточка оборвана после двух предложений — это фрагмент, а не список"
+mc4ru_0285,http://lewi.ru/576387-letniy-radio-hit-5-2013.html,noise,fragment,0,0.7985016395334952,1,,
+mc4ru_0286,http://host.net.kg/world/242-ateroskleroz-i-gipertonicheskaja-bolezn.html,good,,0,0.16058214162846327,0,,медицинская статья
+mc4ru_0287,http://www.equipnet.ru/articles/market/market_690.html,good,,1,0.3389250861652266,0,,"проверено автором: связная статья, сверху мусор меню рубрик"
+mc4ru_0288,http://angara.net/forum/t110164,good,,0,0.4611296500090634,0,,"форум, приглашение на регату"
+mc4ru_0289,http://oversunmercury.ru/product/lyuksmetr-tm-720/,noise,fragment,0,0.7051455708782576,1,,
+mc4ru_0290,https://teveg.com/ru/sites/activtrades.ru/,noise,seo,0,0.5611600236676362,1,,автогенерируемый анализ сайта
+mc4ru_0291,http://velikiynovgorod.ru/news/actions/mitin-posetil-punkt-vesovogo-kontrolya-v-chudovskom-rayone-usloviya-svinskie-i-dorogi-razbivayutsya-iz-za-bezdeystviya/,good,,0,0.21083763060174956,0,,
+mc4ru_0292,https://mirtrenagerov.ru/catalog/begovye-dorozhki/vision-t60-begovaya-dorozhka-.html,good,,1,0.6672315536756268,1,FP (good→noise),проверено автором: короткое связное описание тренажёра
+mc4ru_0293,http://www.vesti.ru/doc.html?id=341482,good,,0,0.46952461044691257,0,,
+mc4ru_0294,http://testox.ru/rebenok/kak-vybrat-detskuyu-krovatku/,good,,0,0.32914419057673905,0,,
+mc4ru_0295,http://znamenka.ua.kedit-internet.ru/kredit-dlya-malogo-biznesa,noise,seo,0,0.6558326398268771,1,,шаблон с подстановкой города
+mc4ru_0296,https://evroremontstroy.ru/serpuhov/remont-i-otdelka/remont-kuhni/kosmeticheskiy-remont-kuhni,noise,seo,0,0.6254944056838684,1,,шаблон с подстановкой города
+mc4ru_0297,https://www.avito.ru/novosibirsk/zapchasti_i_aksessuary/tomahawk_tw-7000_496501821,noise,boilerplate,0,0.6065234379549818,1,,объявление тонет в интерфейсе Avito
+mc4ru_0298,https://bookshop.ru/catalog/id/1913791/,good,,0,0.40043943254423336,0,,"аннотация книги, повтор абзаца"
+mc4ru_0299,https://ru-wiki.ru/wiki/%D0%9F%D0%B8%D1%89%D0%B5%D0%B2%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C,noise,fragment,1,0.5470924537564524,1,,исправлено автором (good → noise/fragment): обрывок статьи Википедии
